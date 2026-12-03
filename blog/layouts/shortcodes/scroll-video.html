@@ -1,0 +1,16 @@
+{{- /*
+  A short, muted animation that plays once each time it scrolls into view.
+  Paths are relative to the page bundle, so the files sit next to index.md.
+
+  {{< scroll-video src="anim.mp4" poster="anim-poster.png"
+        label="What the animation shows, for screen readers" >}}
+*/ -}}
+{{- $base := .Page.RelPermalink -}}
+{{- if not (.Page.Scratch.Get "scrollVideoAssets") -}}
+{{- .Page.Scratch.Set "scrollVideoAssets" true -}}
+<link rel="stylesheet" href="{{ .Site.Params.staticPath }}/css/scroll-video.css">
+<script src="{{ .Site.Params.staticPath }}/js/scroll-video.js" defer></script>
+{{- end }}
+<figure class="scroll-video">
+  <video src="{{ $base }}{{ .Get "src" }}"{{ with .Get "poster" }} poster="{{ $base }}{{ . }}"{{ end }} muted playsinline preload="auto" aria-label="{{ .Get "label" }}"></video>
+</figure>

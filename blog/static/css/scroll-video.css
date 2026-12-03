@@ -1,0 +1,11 @@
+/* Animations from the scroll-video shortcode. */
+.scroll-video {
+  margin: 1.5rem 0;
+}
+
+.scroll-video video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
