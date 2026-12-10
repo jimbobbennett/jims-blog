@@ -3,7 +3,7 @@ author: "Jim Bennett"
 date: 2026-12-10
 publishDate: 2026-12-10
 description: "SubQ Savant has a 4M token context window and claims linear-scaling attention. I benchmarked it against Claude Sonnet, Claude Haiku, DeepSeek and Nemotron to see if all that context is actually usable, or just one louder."
-draft: true
+draft: false
 slug: "is-a-large-context-window-useful"
 title: "Is a large context window actually useful, or just \"one louder\"?"
 tags: ["ai", "llms", "context-windows", "sparse-attention", "benchmarks", "evals"]
