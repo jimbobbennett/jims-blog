@@ -1,7 +1,7 @@
 ---
 author: "Jim Bennett"
 date: 2026-12-11
-draft: true
+draft: false
 slug: "personal-agents"
 title: "I don't want to use personal agents"
 description: "Why I don't want AI agents to run my life, and why the friction of doing things myself is where I find the fun."
