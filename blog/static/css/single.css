@@ -124,6 +124,12 @@
   color: var(--text-secondary-color) !important;
 }
 
+/* Opt-in wrapping for prose-like code blocks: ```text {class="wrap"} */
+#single .page-content .highlight.wrap pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
 #single .page-content code {
   color: var(--primary-color) !important;
 }
