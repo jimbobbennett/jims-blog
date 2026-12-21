@@ -3,7 +3,7 @@ author: "Jim Bennett"
 date: 2026-12-21
 publishDate: 2026-12-21
 description: "How the OpenCode, Codex and Mistral Vibe coding agent harnesses have changed as models got better, what research projects like Freehand and HarnessMinusMinus suggest comes next, and best practices for building your own harness."
-draft: true
+draft: false
 slug: "the-evolution-of-the-internals-of-coding-agent-harnesses"
 title: "The evolution of the internals of coding agent harnesses"
 tags: ["ai", "agents", "coding agents", "harness", "opencode", "codex", "evals", "observability"]
