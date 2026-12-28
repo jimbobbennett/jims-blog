@@ -162,8 +162,7 @@ The animated Gifs in this blog post were captured using [LICEcap from Cockos](ht
 <table cellspacing="0" cellpadding="0" style='border: none;border-collapse: collapse;'>
 <tr style='padding: 0;'>
 <td style='padding: 0;vertical-align: top;'>
-<iframe style="width:120px;height:240px;" marginwidth="0" marginheight="0" scrolling="no" frameborder="0" src="//ws-eu.amazon-adsystem.com/widgets/q?ServiceVersion=20070822&OneJS=1&Operation=GetAdHtml&MarketPlace=GB&source=ss&ref=ss_til&ad_type=product_link&tracking_id=expecti-21&marketplace=amazon&region=GB&placement=B00FLW5G74&asins=B00FLW5G74&linkId=&show_border=false&link_opens_in_new_window=true">
-</iframe>
+<a href="https://www.amazon.co.uk/dp/B00FLW5G74?tag=expecti-21" rel="sponsored nofollow">The Shocking Miss Emerald by Caro Emerald on Amazon</a>
 </td>
 <td style='padding: 0px 30px;'>
 <p style='color:rgb(104, 104, 104);!important;'>And as a side line I'll also be listing the music I'm listening to when developing.  Right now I'm listening to 'The Shocking Miss Emerald' by <a href='http://www.caroemerald.com'>Caro Emerald</a>.</p>

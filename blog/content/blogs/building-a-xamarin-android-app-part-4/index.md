@@ -370,8 +370,7 @@ In the next part we'll work on adding an Add button to add a new counter.
 <table cellspacing="0" cellpadding="0" style='border: none;border-collapse: collapse;'>
 <tr style='padding: 0;'>
 <td style='padding: 0;vertical-align: top;'>
-<iframe style="width:120px;height:240px;" marginwidth="0" marginheight="0" scrolling="no" frameborder="0" src="//ws-eu.amazon-adsystem.com/widgets/q?ServiceVersion=20070822&OneJS=1&Operation=GetAdHtml&MarketPlace=GB&source=ss&ref=ss_til&ad_type=product_link&tracking_id=expecti-21&marketplace=amazon&region=GB&placement=B00L1WB9H4&asins=B00L1WB9H4&linkId=&show_border=false&link_opens_in_new_window=true">
-</iframe>
+<a href="https://www.amazon.co.uk/dp/B00L1WB9H4?tag=expecti-21" rel="sponsored nofollow">Sleeping at Last on Amazon</a>
 </td>
 <td style='padding: 0px 30px;'>
 <p style='color:rgb(104, 104, 104);!important;'>Continuing on from the last post where I mentioned what I was listening to whilst developing, today I'm listening to <a href='http://sleepingatlast.com'>Sleeping at Last</a></p>
