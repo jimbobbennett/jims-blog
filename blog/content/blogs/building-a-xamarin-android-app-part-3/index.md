@@ -405,16 +405,13 @@ In the [next part](/blogs/building-a-xamarin-android-app-part-4/) we'll work on 
 <table cellspacing="0" cellpadding="0" style='border: none;border-collapse: collapse;'>
 <tr style='padding: 0;'>
 <td style='padding: 0;vertical-align: top;'>
-<iframe style="width:120px;height:240px;" marginwidth="0" marginheight="0" scrolling="no" frameborder="0" src="//ws-eu.amazon-adsystem.com/widgets/q?ServiceVersion=20070822&OneJS=1&Operation=GetAdHtml&MarketPlace=GB&source=ss&ref=ss_til&ad_type=product_link&tracking_id=expecti-21&marketplace=amazon&region=GB&placement=B0000250CZ&asins=B0000250CZ&linkId=&show_border=false&link_opens_in_new_window=true">
-</iframe>
+<a href="https://www.amazon.co.uk/dp/B0000250CZ?tag=expecti-21" rel="sponsored nofollow">Siren by Heather Nova on Amazon</a>
 </td>
 <td style='padding: 0px 30px;vertical-align: top;'>
-<iframe style="width:120px;height:240px;" marginwidth="0" marginheight="0" scrolling="no" frameborder="0" src="//ws-eu.amazon-adsystem.com/widgets/q?ServiceVersion=20070822&OneJS=1&Operation=GetAdHtml&MarketPlace=GB&source=ss&ref=ss_til&ad_type=product_link&tracking_id=expecti-21&marketplace=amazon&region=GB&placement=B00W3G9LQI&asins=B00W3G9LQI&linkId=&show_border=false&link_opens_in_new_window=true">
-</iframe>
+<a href="https://www.amazon.co.uk/dp/B00W3G9LQI?tag=expecti-21" rel="sponsored nofollow">The Way It Feels by Heather Nova on Amazon</a>
 </td>
 <td style='padding: 0px 30px;vertical-align: top;'>
-<iframe style="width:120px;height:240px;" marginwidth="0" marginheight="0" scrolling="no" frameborder="0" src="//ws-eu.amazon-adsystem.com/widgets/q?ServiceVersion=20070822&OneJS=1&Operation=GetAdHtml&MarketPlace=GB&source=ss&ref=ss_til&ad_type=product_link&tracking_id=expecti-21&marketplace=amazon&region=GB&placement=B00533Y2KI&asins=B00533Y2KI&linkId=&show_border=false&link_opens_in_new_window=true">
-</iframe>
+<a href="https://www.amazon.co.uk/dp/B00533Y2KI?tag=expecti-21" rel="sponsored nofollow">300 Days at Sea by Heather Nova on Amazon</a>
 </td>
 <td style='padding: 0px 30px;'>
 <p style='color:rgb(104, 104, 104);!important;'>Continuing on from the last post where I mentioned what I was listening to whilst developing, today I'm listening to <a href='http://www.heathernova.com'>Heather Nova</a></p>

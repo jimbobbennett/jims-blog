@@ -359,16 +359,13 @@ In the [next part](/blogs/building-a-xamarin-android-app-part-3/) we'll start wi
 <table cellspacing="0" cellpadding="0" style='border: none;border-collapse: collapse;'>
 <tr style='padding: 0;'>
 <td style='padding: 0;vertical-align: top;'>
-<iframe style="width:120px;height:240px;" marginwidth="0" marginheight="0" scrolling="no" frameborder="0" src="//ws-eu.amazon-adsystem.com/widgets/q?ServiceVersion=20070822&OneJS=1&Operation=GetAdHtml&MarketPlace=GB&source=ss&ref=ss_til&ad_type=product_link&tracking_id=expecti-21&marketplace=amazon&region=GB&placement=B00E4JGPO8&asins=B00E4JGPO8&linkId=&show_border=false&link_opens_in_new_window=true">
-</iframe>
+<a href="https://www.amazon.co.uk/dp/B00E4JGPO8?tag=expecti-21" rel="sponsored nofollow">My First Decade by Nicola Benedetti on Amazon</a>
 </td>
 <td style='padding: 0px 30px;vertical-align: top;'>
-<iframe style="width:120px;height:240px;" marginwidth="0" marginheight="0" scrolling="no" frameborder="0" src="//ws-eu.amazon-adsystem.com/widgets/q?ServiceVersion=20070822&OneJS=1&Operation=GetAdHtml&MarketPlace=GB&source=ss&ref=ss_til&ad_type=product_link&tracking_id=expecti-21&marketplace=amazon&region=GB&placement=B00JLZVJSM&asins=B00JLZVJSM&linkId=&show_border=false&link_opens_in_new_window=true">
-</iframe>
+<a href="https://www.amazon.co.uk/dp/B00JLZVJSM?tag=expecti-21" rel="sponsored nofollow">Homecoming by Nicola Benedetti on Amazon</a>
 </td>
 <td style='padding: 0px 30px;vertical-align: top;'>
-<iframe style="width:120px;height:240px;" marginwidth="0" marginheight="0" scrolling="no" frameborder="0" src="//ws-eu.amazon-adsystem.com/widgets/q?ServiceVersion=20070822&OneJS=1&Operation=GetAdHtml&MarketPlace=GB&source=ss&ref=ss_til&ad_type=product_link&tracking_id=expecti-21&marketplace=amazon&region=GB&placement=B008CYV046&asins=B008CYV046&linkId=&show_border=false&link_opens_in_new_window=true">
-</iframe>
+<a href="https://www.amazon.co.uk/dp/B008CYV046?tag=expecti-21" rel="sponsored nofollow">The Silver Violin by Nicola Benedetti on Amazon</a>
 </td>
 <td style='padding: 0px 30px;'>
 <p style='color:rgb(104, 104, 104);!important;'>Continuing on from the last post where I mentioned what I was listening to whilst developing, today I'm listening to <a href='http://www.nicolabenedetti.co.uk'>Nicola Benedetti</a></p>
